@@ -1,1 +1,1 @@
-/home/runner/work/jayssam-threads-automation/jayssam-threads-automation/outputs/automation/2026-12-27/JAY-20261227-night-b_ai_result_check-night.json
+/home/runner/work/jayssam-threads-automation/jayssam-threads-automation/outputs/automation/2027-01-01/JAY-20270101-afternoon-c_solo_channel_stack-afternoon.json
